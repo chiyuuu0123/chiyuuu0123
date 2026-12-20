@@ -373,7 +373,7 @@ text{fill:#385f85}.wave{fill:#2888d4}.bird{fill:#326d9f}
 <rect x="822" y="85" width="12" height="12" rx="2.5" class="d2" data-date="2026-12-17"/>
 <rect x="822" y="101" width="12" height="12" rx="2.5" class="d1" data-date="2026-12-18"/>
 <rect x="822" y="117" width="12" height="12" rx="2.5" class="d2" data-date="2026-12-19"/>
-<rect x="838" y="21" width="12" height="12" rx="2.5" class="d3" data-date="2026-12-20"/>
+<rect x="838" y="21" width="12" height="12" rx="2.5" class="d4" data-date="2026-12-20"/>
 <g class="bird"><path d="M380 159q9-3 16 4 5-11 20-11-13 3-19 16-7-8-17-9Z"/><path d="M426 150q8-1 13 4 4-6 12-6-8 3-12 10-5-6-13-8Z"/><path d="M455 163q5-5 11-3 3-5 9-6-6 4-8 9-6-2-12 0Z"/></g>
 <text x="428" y="195" font-size="18" text-anchor="middle" font-family="Georgia,serif" font-style="italic">The sea is wide, and the night is young.</text>
 <defs><path id="wave" d="M0 237q107-30 214 0t214 0t214 0t214 0t214 0t214 0v45H0Z"/></defs>
