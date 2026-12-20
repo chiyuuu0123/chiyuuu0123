@@ -55,4 +55,4 @@
 <a href="https://leetcode.cn/u/xiong-mao-a6/"><img src="assets/leetcode.svg" width="96" alt="LeetCode · 终归序"></a>&nbsp;
 <a href="mailto:2772206489@qq.com"><img src="assets/email.svg" width="165" alt="2772206489@qq.com"></a>
 
-<img src="assets/tide.svg" width="100%" alt="GitHub contribution calendar for chiyuuu0123, December 2025 to December 2026 · 夜未央">
+<img src="https://raw.githubusercontent.com/chiyuuu0123/chiyuuu0123/calendar/tide.svg" width="100%" alt="GitHub contribution calendar for chiyuuu0123 · 夜未央">
