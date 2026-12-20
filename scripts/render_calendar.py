@@ -10,8 +10,14 @@ class Calendar(HTMLParser):
     def __init__(self):
         super().__init__()
         self.days = {}
+        self.expected_end = None
 
     def handle_starttag(self, tag, attrs):
+        if tag == "div":
+            container = dict(attrs)
+            if "js-calendar-graph" in container.get("class", "").split() and "data-to" in container:
+                self.expected_end = date.fromisoformat(container["data-to"][:10])
+            return
         if tag != "td":
             return
         cell = dict(attrs)
@@ -34,6 +40,9 @@ def render(html):
     if not 365 <= len(days) <= 371:
         raise ValueError(f"Incomplete calendar ({len(days)} dates)")
     start, end = min(days), max(days)
+    # Losing the last few cells can still leave 365 or more consecutive dates.
+    if calendar.expected_end is not None and end != calendar.expected_end:
+        raise ValueError(f"Expected calendar through {calendar.expected_end}, got {end}")
     if start.weekday() != 6 or (end - start).days + 1 != len(days):
         raise ValueError("Calendar dates are not a continuous range starting on Sunday")
     cells = []

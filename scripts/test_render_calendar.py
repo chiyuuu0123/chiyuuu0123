@@ -18,6 +18,14 @@ def calendar_cells(length):
 
 
 class CalendarTests(unittest.TestCase):
+    def test_last_date_must_match_the_graph_even_in_a_partial_week(self):
+        graph = '<div class="js-calendar-graph graph-canvas" data-to="2025-01-04 23:59:59 UTC">'
+        cells = calendar_cells(371)
+        with self.assertRaisesRegex(ValueError, "Expected calendar through 2025-01-04"):
+            render(graph + "".join(cells[:-1]) + "</div>")
+        svg = render(graph + "".join(cells) + "</div>")
+        self.assertIn('data-date="2025-01-04"', svg)
+
     def test_weekday_rows_and_contribution_levels(self):
         cells = calendar_cells(371)
         # GitHub sends a row of Sundays, then Mondays, and so on.
