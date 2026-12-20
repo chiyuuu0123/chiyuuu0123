@@ -1,4 +1,6 @@
-<img src="assets/sea.webp" width="100%" alt="夜未央 · Chiyuuu — a sea breeze and a flock of gulls">
+<p align="center">
+  <img src="assets/sea.svg" width="100%" alt="夜未央 · Chiyuuu — a sea breeze and a flock of gulls">
+</p>
 
 <p align="center">
   <a href="https://www.tongji.edu.cn/"><img src="assets/tongji.svg" width="470" alt="Tongji University · Full-Stack AI Engineer · Class of 2028 · Shanghai, China"></a>
