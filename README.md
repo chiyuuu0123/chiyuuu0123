@@ -26,6 +26,18 @@
   </picture>
 </p>
 
+## <img src="assets/open-source.svg" width="315" align="absmiddle" alt="Open Source Contributions">
+
+<p>
+  <a href="https://github.com/bytedance/deer-flow"><img align="right" src="assets/stars-deerflow.svg" width="77" alt="86,658 stars"></a>
+  <a href="https://github.com/bytedance/deer-flow"><img src="assets/bytedance.png" width="22" align="absmiddle" alt=""> &nbsp;<b>DeerFlow</b></a><img src="assets/spacer.svg" width="11" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Multi‑agent orchestration framework
+</p>
+
+<p>
+  <a href="https://github.com/redai-studio/Relax"><img align="right" src="assets/stars-relax.svg" width="77" alt="701 stars"></a>
+  <a href="https://github.com/redai-studio/Relax"><img src="assets/relax.png" width="22" align="absmiddle" alt=""> &nbsp;<b>Relax</b></a><img src="assets/spacer.svg" width="38" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Async RL engine for multimodal AI
+</p>
+
 ## <img src="assets/projects.svg" width="218" align="absmiddle" alt="Selected Projects">
 
 <p>
