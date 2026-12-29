@@ -4,8 +4,9 @@ The marks identify their respective projects. They do not imply endorsement.
 
 - [DeerFlow](https://github.com/bytedance/deer-flow) is identified by the [ByteDance organization avatar](https://avatars.githubusercontent.com/u/4158466?s=128&v=4) displayed on its GitHub repository.
 - [Relax](https://github.com/redai-studio/Relax/blob/main/docs/public/favicon.png) uses the unmodified documentation favicon from the Apache-2.0 repository.
+- [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/web/public/logo.svg) uses the unmodified web logo from the Apache-2.0 repository.
 
-## Relax
+## Relax and RAGFlow
 
 Apache License
                            Version 2.0, January 2004
