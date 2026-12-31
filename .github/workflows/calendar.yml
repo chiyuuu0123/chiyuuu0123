@@ -1,4 +1,4 @@
-name: Refresh contribution calendar
+name: Refresh contribution calendar and stars
 
 on:
   schedule:
@@ -24,14 +24,31 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        id: output
         with:
           ref: calendar
           path: output
-      - name: Render GitHub's public contribution levels
+      - name: Render contribution calendar
+        id: calendar
         working-directory: output
         run: |
           python3 ../scripts/render_calendar.py
           git add tide.svg
+
+      - name: Render repository stars
+        id: stars
+        if: ${{ !cancelled() && steps.output.outcome == 'success' }}
+        working-directory: output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 ../scripts/render_stars.py
+          git add stars-*.svg
+
+      - name: Publish successful updates
+        if: ${{ !cancelled() && (steps.calendar.outcome == 'success' || steps.stars.outcome == 'success') }}
+        working-directory: output
+        run: |
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution calendar'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile graphics'
           git push origin HEAD:refs/heads/calendar

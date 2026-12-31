@@ -29,17 +29,17 @@
 ## <img src="assets/open-source.svg" width="315" align="absmiddle" alt="Open Source Contributions">
 
 <p>
-  <a href="https://github.com/infiniflow/ragflow"><img align="right" src="assets/stars-ragflow.svg" width="68" alt="96.3k stars"></a>
+  <a href="https://github.com/infiniflow/ragflow"><img align="right" src="https://raw.githubusercontent.com/chiyuuu0123/chiyuuu0123/calendar/stars-ragflow.svg" width="68" alt="RAGFlow stars"></a>
   <a href="https://github.com/infiniflow/ragflow"><img src="assets/ragflow.svg" width="22" align="absmiddle" alt=""> &nbsp;<b>RAGFlow</b></a><img src="assets/spacer.svg" width="14" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RAG engine for AI agents
 </p>
 
 <p>
-  <a href="https://github.com/bytedance/deer-flow"><img align="right" src="assets/stars-deerflow.svg" width="68" alt="87.3k stars"></a>
+  <a href="https://github.com/bytedance/deer-flow"><img align="right" src="https://raw.githubusercontent.com/chiyuuu0123/chiyuuu0123/calendar/stars-deerflow.svg" width="68" alt="DeerFlow stars"></a>
   <a href="https://github.com/bytedance/deer-flow"><img src="assets/bytedance.png" width="22" align="absmiddle" alt=""> &nbsp;<b>DeerFlow</b></a><img src="assets/spacer.svg" width="11" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Multi‑agent orchestration framework
 </p>
 
 <p>
-  <a href="https://github.com/redai-studio/Relax"><img align="right" src="assets/stars-relax.svg" width="68" alt="747 stars"></a>
+  <a href="https://github.com/redai-studio/Relax"><img align="right" src="https://raw.githubusercontent.com/chiyuuu0123/chiyuuu0123/calendar/stars-relax.svg" width="68" alt="Relax stars"></a>
   <a href="https://github.com/redai-studio/Relax"><img src="assets/relax.png" width="22" align="absmiddle" alt=""> &nbsp;<b>Relax</b></a><img src="assets/spacer.svg" width="38" alt=""> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Async RL engine for multimodal AI
 </p>
 
